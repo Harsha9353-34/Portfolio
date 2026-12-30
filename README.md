@@ -23,6 +23,7 @@ A single-page portfolio that shows my background, projects, certifications and s
 ## Features
 
 - Sensor Anomaly Lab has a hosted Streamlit demo linked from the Projects section
+- MindBridge has a hosted Vercel app linked from the Projects section
 - Responsive layout that works on phones, tablets and desktops
 - Light and dark themes, with a toggle that remembers your choice
 - Clean bento-style layout with clearly separated sections
