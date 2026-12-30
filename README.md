@@ -15,13 +15,14 @@ A single-page portfolio that shows my background, projects, certifications and s
 | Intro | Name, "Open to work" badge, links to resume, GitHub and LinkedIn |
 | About me | A short introduction and a summary of my software development skills |
 | Experience and education | Development Intern at StaxTech (July 2025) and B.Tech in CSE |
-| Projects | MindBridge, Form Builder Application, Online Quiz Web Application, Student Performance Prediction |
+| Projects | Sensor Anomaly Lab, MindBridge, Form Builder Application, Online Quiz Web Application, Student Performance Prediction |
 | Certifications | HackerRank skill certificates, each linked to its verification page |
 | Skills | Languages, frameworks, databases and tools |
 | Contact | Email, resume, LinkedIn and GitHub |
 
 ## Features
 
+- Sensor Anomaly Lab has a hosted Streamlit demo linked from the Projects section
 - Responsive layout that works on phones, tablets and desktops
 - Light and dark themes, with a toggle that remembers your choice
 - Clean bento-style layout with clearly separated sections
